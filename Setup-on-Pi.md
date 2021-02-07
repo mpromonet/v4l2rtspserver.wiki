@@ -9,6 +9,12 @@ cmake .
 make
 sudo make install
 ```
+If this fails due to live555 recent changes try : 
+```
+rm -rf live live555.tar.gz CMakeFiles CMakeCache.txt *.cmake
+cmake -D LIVE555URL=https://download.videolan.org/pub/contrib/live555/live.2021.01.29.tar.gz .
+make
+```
 
 ```
 Usage:
